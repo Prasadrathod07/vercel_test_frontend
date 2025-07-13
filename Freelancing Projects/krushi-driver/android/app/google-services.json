@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "799865118985",
+    "firebase_url": "https://krushi-express-120e4-default-rtdb.firebaseio.com",
+    "project_id": "krushi-express-120e4",
+    "storage_bucket": "krushi-express-120e4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799865118985:android:97ec294c4a88f2cd2eb3d8",
+        "android_client_info": {
+          "package_name": "com.krushi.driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFTWIAGd0j_t7CUGbQ7EeCgqgk9TNugc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

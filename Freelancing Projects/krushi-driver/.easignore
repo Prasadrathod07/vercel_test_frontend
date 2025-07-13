@@ -1,0 +1,26 @@
+# .easignore
+
+# Ignore OS folders
+AppData/
+*.jfm
+*.lock
+.DS_Store
+.gradle/
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Git
+.git/
+.gitignore
+
+# Android build
+android/.gradle/
+android/build/
+
+# Misc
+*.log
